@@ -2,9 +2,11 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Mentions légales et confidentialité · VC Event</title>
 <meta name="description" content="Mentions légales et politique de confidentialité du site VC Event.">
+<meta name="theme-color" content="#FFFBF7" id="couleurHaut">
+<style>html{background:#FFFBF7}</style>
 <link rel="icon" href="logo.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400-italic.css">
@@ -482,6 +484,15 @@ body.hero-blanc header:not(.fixe) .logo-b{display:block}
 .hero:not(.page) h1{font-size:clamp(34px,9.2vw,48px)}
 @media(min-width:860px){.hero:not(.page) h1{font-size:clamp(44px,4.6vw,68px)}}
 
+/* plein écran sur iPhone : le site passe sous l'heure et la batterie */
+header{padding-top:calc(18px + env(safe-area-inset-top))}
+header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
+.menu{padding-top:calc(96px + env(safe-area-inset-top))}
+.menu .fermer{top:calc(20px + env(safe-area-inset-top))}
+@media(max-width:859px){.hero .wrap{padding-top:calc(108px + env(safe-area-inset-top))}}
+@media(max-width:859px){.hero.teinte .haut{padding-top:calc(112px + env(safe-area-inset-top))}}
+.legal{padding-top:calc(140px + env(safe-area-inset-top))}
+
 </style>
 </head>
 <body class="clair">
@@ -576,7 +587,13 @@ body.hero-blanc header:not(.fixe) .logo-b{display:block}
   // En-tête : il se pose sur fond crème au défilement (toujours sur les pages sans photo)
   const entete = document.getElementById('entete');
   const clair = document.body.classList.contains('clair');
-  const majEntete = () => entete.classList.toggle('fixe', clair || scrollY > 30);
+  const couleurHaut = document.getElementById('couleurHaut'), hautInitial = couleurHaut.content;
+  const majEntete = () => {
+    const f = clair || scrollY > 30;
+    entete.classList.toggle('fixe', f);
+    const c = f ? '#FFFBF7' : hautInitial;
+    if (couleurHaut.content !== c) { couleurHaut.content = c; document.documentElement.style.background = c; }
+  };
   majEntete(); addEventListener('scroll', majEntete, { passive: true });
 
   // Menu
