@@ -127,7 +127,7 @@ header.fixe .logo-b{display:block}header.fixe .logo-c{display:none}
 .carte:hover img{transform:scale(1.06)}
 .carte::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(59,10,18,.85) 0%,rgba(59,10,18,.1) 55%,transparent)}
 .carte .texte{position:absolute;left:0;right:0;bottom:0;padding:26px;z-index:2}
-.carte .num{font-family:var(--script);font-size:30px;color:var(--rose);line-height:1}
+.carte .num{font-family:var(--serif);font-weight:500;letter-spacing:.18em;font-size:26px;color:var(--rose);line-height:1}
 .carte h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4vw,40px);text-transform:uppercase;line-height:1;margin:6px 0 10px}
 .carte p{font-size:13px;max-width:330px;opacity:.85}
 .carte .verre{position:absolute;top:18px;right:18px;z-index:2;background:rgba(255,251,247,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,251,247,.3);border-radius:40px;padding:8px 14px;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
@@ -280,7 +280,7 @@ footer .bas{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;p
 @media(max-width:900px){.formules{grid-template-columns:1fr}}
 .formule{background:var(--creme);border:1px solid rgba(107,15,26,.14);border-radius:22px;padding:30px 26px 28px;display:flex;flex-direction:column;position:relative}
 .formule.signature{background:var(--bordeaux);color:var(--creme);border-color:transparent;box-shadow:0 30px 50px -36px rgba(59,10,18,.8)}
-.formule .num{font-family:var(--script);font-size:36px;color:var(--rouge);line-height:1}
+.formule .num{font-family:var(--serif);font-weight:500;letter-spacing:.18em;font-size:30px;color:var(--rouge);line-height:1}
 .formule.signature .num{color:var(--rose)}
 .formule .badge{position:absolute;top:26px;right:22px;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;border:1px solid currentColor;border-radius:30px;padding:6px 12px;color:var(--rouge)}
 .formule.signature .badge{color:var(--rose)}
@@ -495,6 +495,15 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
 
 @media(min-width:901px){.formules:has(> :nth-child(2):last-child){grid-template-columns:1fr 1fr;max-width:880px}}
 
+/* avis : plusieurs témoignages qui défilent */
+.temoins{display:flex;justify-content:center;gap:16px;margin:0 auto 40px}
+.temoins .temoin{margin:0}
+.temoins.plusieurs{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 22px 24px;margin:0 -22px 16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.temoins.plusieurs::-webkit-scrollbar{display:none}
+.temoins.plusieurs .temoin{flex:0 0 min(84vw,520px);scroll-snap-align:center}
+.temoin .etoiles-avis{color:var(--rouge);letter-spacing:.2em;font-size:14px;margin-top:20px}
+@media(min-width:1000px){.temoins.plusieurs{max-width:1180px;margin-left:auto;margin-right:auto}}
+
 </style>
 </head>
 <body class="hero-clair hero-blanc">
@@ -533,7 +542,7 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
     <div class="haut">
       <div class="bascule rev"><a href="demandes" aria-current="page">Demandes en mariage</a><a href="mariage">Wedding planning</a></div>
       <p class="sur rev">Partout en Île-de-France</p>
-      <h1 class="titre rev d1">Elle ne sait <span class="script">pas</span> encore</h1>
+      <h1 class="titre rev d1">Un projet <span class="script">en</span> tête ?</h1>
     </div>
     <div class="bas">
       <p class="chapo rev d2">Vous choisissez le moment, nous créons le décor. Tout est installé avant votre arrivée et démonté après votre oui.</p>
@@ -554,7 +563,7 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
     <div class="formules">
       <article class="formule rev">
         <span class="badge">Nouveauté</span>
-        <span class="num">un</span>
+        <span class="num">I</span>
         <h3>Le voilage</h3>
         <p>Des voilages légers, la lueur des bougies et des pétales : une ambiance douce et intime, parfaite chez vous ou dans un petit lieu.</p>
         <ul><li>Voilages et drapés</li><li>Bougies et pétales de roses</li><li>Ambiance musicale</li></ul>
@@ -562,15 +571,15 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
       </article>
       <article class="formule signature rev d1">
         <span class="badge">Notre signature</span>
-        <span class="num">deux</span>
+        <span class="num">II</span>
         <h3>L'arche cœur</h3>
         <p>Notre arche cœur en roses, rouge ou rose, entourée de bougies et de pétales. Celle que l'on voit sur toutes nos photos.</p>
-        <ul><li>Arche cœur en roses</li><li>Lettres lumineuses ou néon</li><li>Bougies, pétales et bouquet</li></ul>
+        <ul><li>Arche cœur en roses</li><li>Lettres lumineuses ou néon</li><li>Bougies, pétales et fleurs</li></ul>
         <p class="prix">Prix bientôt · devis sur demande</p>
       </article>
       <article class="formule rev d2">
         <span class="badge">Le grand geste</span>
-        <span class="num">trois</span>
+        <span class="num">III</span>
         <h3>La grande arche</h3>
         <p>Une arche monumentale et un décor complet, pour les lieux qui appellent le spectacle et les demandes dont on parle longtemps.</p>
         <ul><li>Grande arche en roses</li><li>Décor complet sur mesure</li><li>Allée de bougies et de fleurs</li></ul>
@@ -611,7 +620,7 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
     </div>
     <div class="options">
       <div class="option rev"><h3>Heure supplémentaire</h3><p>Pour prendre votre temps, profiter et faire des photos.</p></div>
-      <div class="option rev d1"><h3>Après 22 heures</h3><p>Une demande sous les étoiles, en soirée.</p></div>
+      <div class="option rev d1"><h3>Après 21 heures</h3><p>Une demande sous les étoiles, en soirée.</p></div>
       <div class="option rev d2"><h3>Demande urgente</h3><p>Moins de deux semaines avant ? On fait tout pour vous suivre.</p></div>
       <div class="option rev d3"><h3>Recherche de lieu</h3><p>Pas encore d'endroit ? Nous trouvons le lieu idéal.</p></div>
     </div>
@@ -625,7 +634,7 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
         <span class="sur">Comment ça se passe</span>
         <h2 class="titre">De votre idée <span class="script">au</span> grand moment</h2>
       </div>
-      <p class="rev d1">Réponse sous 24 à 48 heures. Le jour J, nous arrivons en avance pour tout installer avant votre arrivée.</p>
+      <p class="rev d1">Réponse sous 48 à 72 heures. Le jour J, nous arrivons en avance pour tout installer avant votre arrivée.</p>
     </div>
     <div class="etapes">
       <div class="etape rev"><span class="n">01</span><h3>On s'écrit</h3><p>Vous nous racontez votre histoire, le lieu imaginé, la date rêvée.</p></div>
@@ -661,7 +670,7 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
 <section class="appel grain">
   <div class="wrap">
     <span class="sur rev">Votre moment commence ici</span>
-    <h2 class="titre rev d1">Elle ne sait <span class="script">pas</span> encore</h2>
+    <h2 class="titre rev d1">Un projet <span class="script">en</span> tête ?</h2>
     <p class="rev d2">Racontez-nous votre histoire : nous imaginons le décor de votre oui.</p>
     <a class="pill clair rev d3" href="contact#demande">Réserver ma date <i>→</i></a>
   </div>
@@ -684,7 +693,7 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
       <div class="marque">VC Event<br><span class="script">de vision et de grâce</span></div>
       <ul>
         <li><a href="mailto:contact@vc-event.fr">contact@vc-event.fr</a></li>
-        <li>Île-de-France · déplacements hors région sur demande</li>
+        <li>Île-de-France · déplacements hors Île-de-France sur devis</li>
         <li><a href="demandes">Demandes en mariage</a> · <a href="mariage">Wedding planning</a></li>
         <li><a href="realisations">Réalisations</a> · <a href="histoire">Notre histoire</a> · <a href="contact">Contact</a></li>
         <li><a href="avis">Laisser un avis</a> · <a href="mentions-legales">Mentions légales et confidentialité</a></li>
@@ -739,6 +748,23 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
   if (retour) {
     retour.value = location.href.split('#')[0].split('?')[0] + '?merci#reserver';
     if (new URLSearchParams(location.search).has('merci')) { document.getElementById('demande').hidden = true; document.getElementById('merci').hidden = false; }
+    // Envoi sans quitter la page : le message de remerciement s'affiche tout de suite
+    const fm = document.getElementById('demande');
+    if (fm) fm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const bt = fm.querySelector('button[type=submit]');
+      if (bt) { bt.disabled = true; bt.style.opacity = '.6'; }
+      fetch('https://formsubmit.co/ajax/contact@vc-event.fr', { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(fm) })
+        .then(r => r.json())
+        .then(d => {
+          if (d && (d.success === 'true' || d.success === true)) {
+            const m = document.getElementById('merci');
+            fm.hidden = true; m.hidden = false;
+            m.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          } else { throw new Error('echec'); }
+        })
+        .catch(() => { if (bt) { bt.disabled = false; bt.style.opacity = ''; } fm.submit(); });
+    });
   }
 
   // Enveloppe (accueil)
@@ -765,6 +791,27 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
     addEventListener('keydown', e => { if (!vis.classList.contains('ouverte')) return; if (e.key === 'Escape') fermer(); if (e.key === 'ArrowLeft') montrer(i - 1); if (e.key === 'ArrowRight') montrer(i + 1); });
     let x0 = null; vis.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
     vis.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) montrer(i + (dx < 0 ? 1 : -1)); x0 = null; });
+  }
+
+  // Avis publiés dans le livre d'or : ils s'ajoutent tout seuls sur le site
+  const blocAvis = document.getElementById('temoins');
+  if (blocAvis) {
+    const URL_AVIS = 'https://script.google.com/macros/s/AKfycbw6yXOuTOE0TcaspwKpsY9jZyqySVHwINqRj_1F1xW3bnKZciq7LCwHOy93Obb9SMJH/exec';
+    const esc = t => String(t || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    fetch(URL_AVIS + '?action=public').then(r => r.json()).then(d => {
+      if (!d || !d.ok || !d.avis || !d.avis.length) return;
+      d.avis.slice().reverse().forEach(a => {
+        const nom = esc(a.prenom) + (a.nom ? ' ' + esc(String(a.nom).trim().charAt(0)) + '.' : '');
+        const quoi = (a.prestation === 'mariage' ? 'Mariage' : 'Demande en mariage') + (a.ville ? ' · ' + esc(a.ville) : '');
+        const n = Math.max(0, Math.min(5, parseInt(a.note, 10) || 5));
+        const b = document.createElement('blockquote');
+        b.className = 'temoin';
+        b.innerHTML = '<div class="etoiles-avis">' + '★'.repeat(n) + '</div><p>' + esc(a.avis) + '</p><div class="qui">' + nom + '</div><div class="quoi">' + quoi + '</div>';
+        blocAvis.appendChild(b);
+      });
+      blocAvis.classList.add('plusieurs');
+      document.getElementById('glisserAvis').hidden = false;
+    }).catch(() => {});
   }
 
   // Année
