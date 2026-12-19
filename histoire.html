@@ -6,7 +6,7 @@
 <title>Notre histoire · VC Event</title>
 <meta name="description" content="VC Event, c'est Victoria et Clémence : deux amies qui mettent en scène les demandes en mariage et les mariages en Île-de-France.">
 <meta name="theme-color" content="#0c0205" id="couleurHaut">
-<style>html{background:#0c0205}</style>
+<style>html,body{background:#0c0205}main{background:var(--creme);display:block}</style>
 <link rel="icon" href="logo.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400-italic.css">
@@ -499,10 +499,10 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
 
 <header id="entete">
   <div class="wrap nav">
-    <a href="index.html" aria-label="VC Event, accueil"><img class="logo-c" src="logo-creme.png" alt="VC Event"><img class="logo-b" src="logo.png" alt=""></a>
-    <nav class="liens" aria-label="Pages"><a href="demandes.html">Demandes en mariage</a><a href="mariage.html">Wedding planning</a><a href="realisations.html">Réalisations</a><a href="histoire.html" aria-current="page">Notre histoire</a></nav>
+    <a href="./" aria-label="VC Event, accueil"><img class="logo-c" src="logo-creme.png" alt="VC Event"><img class="logo-b" src="logo.png" alt=""></a>
+    <nav class="liens" aria-label="Pages"><a href="demandes">Demandes en mariage</a><a href="mariage">Wedding planning</a><a href="realisations">Réalisations</a><a href="histoire" aria-current="page">Notre histoire</a></nav>
     <div class="droite">
-      <a class="pill plein" href="contact.html#demande">Réserver <i>↗</i></a>
+      <a class="pill plein" href="contact#demande">Réserver <i>↗</i></a>
       <button class="burger" id="ouvrirMenu" aria-label="Ouvrir le menu"><span></span></button>
     </div>
   </div>
@@ -511,14 +511,14 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
 <nav class="menu grain" id="menu" aria-label="Menu">
   <button class="fermer" id="fermerMenu" aria-label="Fermer le menu">✕</button>
   <ol>
-    <li><a href="index.html"><small>01</small>Accueil</a></li>
-    <li><a href="demandes.html"><small>02</small>Demandes en mariage</a></li>
-    <li><a href="mariage.html"><small>03</small>Wedding planning</a></li>
-    <li><a href="realisations.html"><small>04</small>Réalisations</a></li>
-    <li><a href="histoire.html" aria-current="page"><small>05</small>Notre histoire</a></li>
-    <li><a href="contact.html"><small>06</small>Contact</a></li>
+    <li><a href="./"><small>01</small>Accueil</a></li>
+    <li><a href="demandes"><small>02</small>Demandes en mariage</a></li>
+    <li><a href="mariage"><small>03</small>Wedding planning</a></li>
+    <li><a href="realisations"><small>04</small>Réalisations</a></li>
+    <li><a href="histoire" aria-current="page"><small>05</small>Notre histoire</a></li>
+    <li><a href="contact"><small>06</small>Contact</a></li>
   </ol>
-  <a class="pill clair resa-menu" href="contact.html#demande">Réserver ma date <i>→</i></a>
+  <a class="pill clair resa-menu" href="contact#demande">Réserver ma date <i>→</i></a>
   <p class="bas">contact@vc-event.fr · Île-de-France</p>
 </nav>
 <div class="voile" id="voile"></div>
@@ -610,20 +610,20 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
     <span class="sur rev">Votre moment commence ici</span>
     <h2 class="titre rev d1">Écrivons <span class="script">la</span> suite</h2>
     <p class="rev d2">Votre histoire pourrait être notre prochain oui.</p>
-    <a class="pill clair rev d3" href="contact.html#demande">Réserver ma date <i>→</i></a>
+    <a class="pill clair rev d3" href="contact#demande">Réserver ma date <i>→</i></a>
   </div>
 </section>
 
 <nav class="suite" aria-label="Continuer la visite">
   <div class="wrap">
-    <a class="prec" href="realisations.html"><small>← Page précédente</small><b>Réalisations</b></a>
-    <a class="suiv" href="contact.html"><small>Page suivante →</small><b>Contact</b></a>
+    <a class="prec" href="realisations"><small>← Page précédente</small><b>Réalisations</b></a>
+    <a class="suiv" href="contact"><small>Page suivante →</small><b>Contact</b></a>
   </div>
 </nav>
 
 </main>
 
-<a class="barre-resa" id="barreResa" href="contact.html#demande">Réserver ma date <i>→</i></a>
+<a class="barre-resa" id="barreResa" href="contact#demande">Réserver ma date <i>→</i></a>
 
 <footer>
   <div class="wrap">
@@ -632,9 +632,9 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
       <ul>
         <li><a href="mailto:contact@vc-event.fr">contact@vc-event.fr</a></li>
         <li>Île-de-France · déplacements hors région sur demande</li>
-        <li><a href="demandes.html">Demandes en mariage</a> · <a href="mariage.html">Wedding planning</a></li>
-        <li><a href="realisations.html">Réalisations</a> · <a href="histoire.html">Notre histoire</a> · <a href="contact.html">Contact</a></li>
-        <li><a href="avis.html">Laisser un avis</a> · <a href="mentions-legales.html">Mentions légales et confidentialité</a></li>
+        <li><a href="demandes">Demandes en mariage</a> · <a href="mariage">Wedding planning</a></li>
+        <li><a href="realisations">Réalisations</a> · <a href="histoire">Notre histoire</a> · <a href="contact">Contact</a></li>
+        <li><a href="avis">Laisser un avis</a> · <a href="mentions-legales">Mentions légales et confidentialité</a></li>
       </ul>
     </div>
     <div class="bas"><span>© <span id="annee">2026</span> VC Event</span><span>Demandes en mariage et wedding planning</span></div>
@@ -650,7 +650,7 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
     const f = clair || scrollY > 30;
     entete.classList.toggle('fixe', f);
     const c = f ? '#FFFBF7' : hautInitial;
-    if (couleurHaut.content !== c) { couleurHaut.content = c; document.documentElement.style.background = c; }
+    if (couleurHaut.content !== c) { couleurHaut.content = c; document.documentElement.style.background = c; document.body.style.background = c; }
   };
   majEntete(); addEventListener('scroll', majEntete, { passive: true });
 

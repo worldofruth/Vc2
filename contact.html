@@ -6,7 +6,7 @@
 <title>Contact · VC Event · Réserver votre date</title>
 <meta name="description" content="Écrivez à VC Event pour votre demande en mariage ou votre mariage en Île-de-France. Réponse sous 24 à 48 heures.">
 <meta name="theme-color" content="#0c0205" id="couleurHaut">
-<style>html{background:#0c0205}</style>
+<style>html,body{background:#0c0205}main{background:var(--creme);display:block}</style>
 <link rel="icon" href="logo.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400-italic.css">
@@ -499,8 +499,8 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
 
 <header id="entete">
   <div class="wrap nav">
-    <a href="index.html" aria-label="VC Event, accueil"><img class="logo-c" src="logo-creme.png" alt="VC Event"><img class="logo-b" src="logo.png" alt=""></a>
-    <nav class="liens" aria-label="Pages"><a href="demandes.html">Demandes en mariage</a><a href="mariage.html">Wedding planning</a><a href="realisations.html">Réalisations</a><a href="histoire.html">Notre histoire</a></nav>
+    <a href="./" aria-label="VC Event, accueil"><img class="logo-c" src="logo-creme.png" alt="VC Event"><img class="logo-b" src="logo.png" alt=""></a>
+    <nav class="liens" aria-label="Pages"><a href="demandes">Demandes en mariage</a><a href="mariage">Wedding planning</a><a href="realisations">Réalisations</a><a href="histoire">Notre histoire</a></nav>
     <div class="droite">
       <a class="pill plein" href="#demande">Réserver <i>↗</i></a>
       <button class="burger" id="ouvrirMenu" aria-label="Ouvrir le menu"><span></span></button>
@@ -511,12 +511,12 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
 <nav class="menu grain" id="menu" aria-label="Menu">
   <button class="fermer" id="fermerMenu" aria-label="Fermer le menu">✕</button>
   <ol>
-    <li><a href="index.html"><small>01</small>Accueil</a></li>
-    <li><a href="demandes.html"><small>02</small>Demandes en mariage</a></li>
-    <li><a href="mariage.html"><small>03</small>Wedding planning</a></li>
-    <li><a href="realisations.html"><small>04</small>Réalisations</a></li>
-    <li><a href="histoire.html"><small>05</small>Notre histoire</a></li>
-    <li><a href="contact.html" aria-current="page"><small>06</small>Contact</a></li>
+    <li><a href="./"><small>01</small>Accueil</a></li>
+    <li><a href="demandes"><small>02</small>Demandes en mariage</a></li>
+    <li><a href="mariage"><small>03</small>Wedding planning</a></li>
+    <li><a href="realisations"><small>04</small>Réalisations</a></li>
+    <li><a href="histoire"><small>05</small>Notre histoire</a></li>
+    <li><a href="contact" aria-current="page"><small>06</small>Contact</a></li>
   </ol>
   <a class="pill clair resa-menu" href="#demande">Réserver ma date <i>→</i></a>
   <p class="bas">contact@vc-event.fr · Île-de-France</p>
@@ -586,7 +586,7 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
       </div>
       <label>Votre budget<input name="Budget" placeholder="Même approximatif"></label>
       <label>Racontez-nous<textarea name="Message" rows="4" placeholder="Votre histoire, vos envies, ce qu'elle aime…"></textarea></label>
-      <p class="note">Vos informations servent uniquement à répondre à votre demande. <a href="mentions-legales.html#donnees">En savoir plus</a></p>
+      <p class="note">Vos informations servent uniquement à répondre à votre demande. <a href="mentions-legales#donnees">En savoir plus</a></p>
       <button class="pill plein" type="submit">Envoyer ma demande <i>→</i></button>
       <p class="note">Réponse sous 24 à 48 heures.</p>
     </form>
@@ -610,8 +610,8 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
 
 <nav class="suite" aria-label="Continuer la visite">
   <div class="wrap">
-    <a class="prec" href="histoire.html"><small>← Page précédente</small><b>Notre histoire</b></a>
-    <a class="suiv" href="index.html"><small>Page suivante →</small><b>Accueil</b></a>
+    <a class="prec" href="histoire"><small>← Page précédente</small><b>Notre histoire</b></a>
+    <a class="suiv" href="./"><small>Page suivante →</small><b>Accueil</b></a>
   </div>
 </nav>
 
@@ -626,9 +626,9 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
       <ul>
         <li><a href="mailto:contact@vc-event.fr">contact@vc-event.fr</a></li>
         <li>Île-de-France · déplacements hors région sur demande</li>
-        <li><a href="demandes.html">Demandes en mariage</a> · <a href="mariage.html">Wedding planning</a></li>
-        <li><a href="realisations.html">Réalisations</a> · <a href="histoire.html">Notre histoire</a> · <a href="contact.html">Contact</a></li>
-        <li><a href="avis.html">Laisser un avis</a> · <a href="mentions-legales.html">Mentions légales et confidentialité</a></li>
+        <li><a href="demandes">Demandes en mariage</a> · <a href="mariage">Wedding planning</a></li>
+        <li><a href="realisations">Réalisations</a> · <a href="histoire">Notre histoire</a> · <a href="contact">Contact</a></li>
+        <li><a href="avis">Laisser un avis</a> · <a href="mentions-legales">Mentions légales et confidentialité</a></li>
       </ul>
     </div>
     <div class="bas"><span>© <span id="annee">2026</span> VC Event</span><span>Demandes en mariage et wedding planning</span></div>
@@ -644,7 +644,7 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
     const f = clair || scrollY > 30;
     entete.classList.toggle('fixe', f);
     const c = f ? '#FFFBF7' : hautInitial;
-    if (couleurHaut.content !== c) { couleurHaut.content = c; document.documentElement.style.background = c; }
+    if (couleurHaut.content !== c) { couleurHaut.content = c; document.documentElement.style.background = c; document.body.style.background = c; }
   };
   majEntete(); addEventListener('scroll', majEntete, { passive: true });
 
