@@ -260,13 +260,18 @@
 
   async function entrer(v){
     cle = v;
-    $('erreurConnexion').textContent = '';
+    $('erreurConnexion').style.color = '';
+    $('erreurConnexion').textContent = 'Connexion en cours… cela peut prendre quelques secondes.';
+    const bt = $('formConnexion').querySelector('button'); if (bt) { bt.disabled = true; bt.style.opacity = '.6'; }
     try {
       await charger();
       sauverCle(cle);
+      $('erreurConnexion').textContent = '';
+      if (bt) { bt.disabled = false; bt.style.opacity = ''; }
       $('ecranConnexion').style.display = 'none';
       $('ecranAvis').style.display = 'block';
     } catch(err) {
+      if (bt) { bt.disabled = false; bt.style.opacity = ''; }
       sauverCle('');
       $('ecranConnexion').style.display = 'grid';
       $('ecranAvis').style.display = 'none';
