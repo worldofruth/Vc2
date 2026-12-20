@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>VC Event · Marriage proposals and wedding planning · Paris &amp; Île-de-France</title>
+<meta name="description" content="VC Event designs marriage proposals and plans weddings in Paris and Île-de-France. De vision et de grâce.">
+<meta name="theme-color" content="#0c0205" id="couleurHaut">
+<style>html,body{background:#0c0205}main{background:var(--creme);display:block}</style>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bodoni-moda@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/pinyon-script@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/300.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/500.css">
+<style>
+
+:root{
+  --nuit:#3B0A12; --bordeaux:#6B0F1A; --rouge:#8B1538; --rose:#D4A5A5; --rose-pale:#F2E2DE;
+  --creme:#FFFBF7; --papier:#F4EADF; --noir:#0A0A0A; --gris:#6d6360;
+  --serif:'Bodoni Moda','Didot','Bodoni 72',Georgia,serif;
+  --script:'Pinyon Script','Snell Roundhand',cursive;
+  --sans:'Montserrat',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.8,.2,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--noir);background:var(--creme);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+video::-webkit-media-controls,video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;background:none;border:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.sur{font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;font-weight:500}
+.script{font-family:var(--script);font-weight:400;text-transform:none;letter-spacing:0}
+.titre{font-family:var(--serif);font-weight:400;text-transform:uppercase;letter-spacing:-.01em;line-height:.95}
+.titre .script{display:inline-block;font-size:1.05em;line-height:.5;margin:0 .04em;transform:translateY(.08em)}
+.pill{display:inline-flex;align-items:center;gap:12px;border-radius:40px;padding:14px 16px 14px 26px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;transition:transform .4s var(--ease),background .3s,color .3s}
+.pill i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:13px;transition:transform .4s var(--ease)}
+.pill:hover{transform:translateY(-2px)}
+.pill:hover i{transform:rotate(-45deg)}
+.pill.plein{background:var(--bordeaux);color:var(--creme)}
+.pill.plein i{background:var(--creme);color:var(--bordeaux)}
+.pill.clair{background:var(--creme);color:var(--bordeaux)}
+.pill.clair i{background:var(--bordeaux);color:var(--creme)}
+.pill.ligne{border:1px solid currentColor;padding:13px 15px 13px 25px}
+.pill.ligne i{border:1px solid currentColor}
+
+/* ---------- cachet d'ouverture ---------- */
+.cachet{position:fixed;inset:0;z-index:100;background:var(--papier);display:grid;place-items:center;transition:opacity .9s var(--ease),visibility .9s}
+.cachet.ouvert{opacity:0;visibility:hidden}
+.cachet .boite{text-align:center;transition:transform .9s var(--ease)}
+.cachet.ouvert .boite{transform:scale(1.15)}
+.sceau{width:150px;height:150px;margin:0 auto;border-radius:50%;background:var(--rouge);display:grid;place-items:center;position:relative;
+  box-shadow:inset 0 -6px 14px rgba(0,0,0,.35),inset 0 6px 12px rgba(255,255,255,.18),0 14px 30px -10px rgba(59,10,18,.6);
+  clip-path:polygon(50% 0,58% 4%,67% 2%,73% 8%,82% 8%,85% 16%,93% 19%,93% 28%,99% 35%,96% 43%,100% 50%,96% 57%,99% 65%,93% 72%,93% 81%,85% 84%,82% 92%,73% 92%,67% 98%,58% 96%,50% 100%,42% 96%,33% 98%,27% 92%,18% 92%,15% 84%,7% 81%,7% 72%,1% 65%,4% 57%,0 50%,4% 43%,1% 35%,7% 28%,7% 19%,15% 16%,18% 8%,27% 8%,33% 2%,42% 4%)}
+.sceau::before{content:"";position:absolute;inset:16px;border-radius:50%;border:1.5px solid rgba(255,251,247,.25);box-shadow:inset 0 2px 4px rgba(0,0,0,.25)}
+.sceau img{width:62px;filter:drop-shadow(0 -1px 0 rgba(0,0,0,.35)) drop-shadow(0 1px 0 rgba(255,255,255,.2));opacity:.92}
+.cachet p.script{font-size:34px;color:var(--bordeaux);margin-top:26px}
+.cachet .sur{color:var(--gris);margin-top:6px;display:block}
+.cachet button{margin-top:30px}
+
+/* ---------- en-tête ---------- */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,box-shadow .4s,padding .4s,color .4s;padding:18px 0;color:var(--creme)}
+header.fixe{color:var(--bordeaux);background:rgba(255,251,247,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(107,15,26,.08);padding:10px 0}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.nav img{width:34px}
+.nav .logo-b{display:none}
+header.fixe .logo-b{display:block}header.fixe .logo-c{display:none}
+.nav .droite{display:flex;align-items:center;gap:10px}
+.nav .pill{padding:10px 12px 10px 20px;font-size:10px}
+.nav .pill i{width:22px;height:22px}
+.burger{width:44px;height:44px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center;color:inherit}
+.burger span{display:block;width:16px;height:1px;background:currentColor;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:16px;height:1px;background:currentColor}
+.burger span::before{top:-5px}.burger span::after{top:5px}
+@media(max-width:520px){.nav .pill{display:none}}
+
+/* ---------- menu plein écran ---------- */
+.menu{position:fixed;inset:0;z-index:60;background:var(--nuit);color:var(--creme);display:flex;flex-direction:column;justify-content:center;padding:0 28px;
+  clip-path:circle(0 at calc(100% - 44px) 40px);transition:clip-path .8s var(--ease)}
+.menu.ouvert{clip-path:circle(150% at calc(100% - 44px) 40px)}
+.menu .fermer{position:absolute;top:18px;right:22px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,251,247,.3);font-size:18px}
+.menu ol{list-style:none;max-width:1180px;margin:0 auto;width:100%}
+.menu li{overflow:hidden;border-bottom:1px solid rgba(212,165,165,.18)}
+.menu a{display:flex;align-items:baseline;gap:16px;padding:14px 0;font-family:var(--serif);font-size:clamp(30px,7vw,64px);text-transform:uppercase;line-height:1;transform:translateY(110%);transition:transform .7s var(--ease),color .3s}
+.menu.ouvert a{transform:none}
+.menu li:nth-child(2) a{transition-delay:.06s}.menu li:nth-child(3) a{transition-delay:.12s}.menu li:nth-child(4) a{transition-delay:.18s}.menu li:nth-child(5) a{transition-delay:.24s}.menu li:nth-child(6) a{transition-delay:.3s}
+.menu a small{font-family:var(--sans);font-size:11px;letter-spacing:.2em;color:var(--rose)}
+.menu a:hover{color:var(--rose)}
+.menu .bas{max-width:1180px;margin:34px auto 0;width:100%;font-size:12px;color:var(--rose);letter-spacing:.08em}
+
+/* ---------- accueil ---------- */
+.hero{position:relative;min-height:100svh;display:flex;color:var(--creme);overflow:hidden;isolation:isolate;background:#0c0205}
+.hero .fond{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 46%;z-index:-2}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,1,3,.92) 0%,rgba(12,2,5,.78) 22%,rgba(20,3,7,.28) 38%,rgba(20,3,7,0) 46%,rgba(40,6,12,.45) 56%,rgba(45,7,13,.86) 65%,rgba(50,8,15,.96) 74%,rgba(59,10,18,.98) 100%)}
+.hero .wrap{width:100%;display:flex;flex-direction:column;justify-content:space-between;padding-top:108px;padding-bottom:44px}
+.hero .sur{color:var(--rose)}
+.hero h1{color:var(--creme);margin:14px 0 0;max-width:9.5em;font-size:clamp(40px,11vw,56px);text-shadow:0 2px 24px rgba(0,0,0,.55)}
+.hero h1 .script{color:#F6E6E2;font-size:1.2em;text-shadow:0 2px 16px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.5)}
+.hero p.chapo{max-width:440px;color:rgba(255,251,247,.9);font-size:15px;text-shadow:0 1px 14px rgba(0,0,0,.6)}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+@media(min-width:860px){
+  .hero{align-items:center;background:linear-gradient(180deg,#0a0204 0%,#1c050a 48%,#4a0b15 100%)}
+  .hero .fond{left:auto;right:0;width:64%;object-position:center 42%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 18%,#000 46%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 18%,#000 46%)}
+  .hero::before{background:radial-gradient(120% 90% at 0% 50%,rgba(10,2,4,.7) 0%,rgba(10,2,4,0) 55%),linear-gradient(180deg,rgba(10,2,4,.35) 0%,rgba(10,2,4,0) 30%,rgba(10,2,4,0) 75%,rgba(10,2,4,.4) 100%)}
+  .hero .wrap{justify-content:center;gap:28px;padding-top:120px;padding-bottom:70px;min-height:100svh}
+  .hero .wrap>*{max-width:min(560px,44vw)}
+  .hero h1{font-size:clamp(48px,5.2vw,78px)}
+}
+
+
+
+/* ---------- univers ---------- */
+.univers{background:var(--papier);padding:100px 0}
+.entete{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:46px}
+.entete h2{font-size:clamp(34px,6vw,64px);color:var(--bordeaux)}
+.entete h2 .script{color:var(--rouge)}
+.entete .sur{color:var(--rouge);display:block;margin-bottom:16px}
+.entete p{max-width:380px;color:var(--gris);font-size:14px}
+.cartes{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:760px){.cartes{grid-template-columns:1fr}}
+.carte{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;color:var(--creme);display:block}
+.carte img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.carte:hover img{transform:scale(1.06)}
+.carte::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(59,10,18,.85) 0%,rgba(59,10,18,.1) 55%,transparent)}
+.carte .texte{position:absolute;left:0;right:0;bottom:0;padding:26px;z-index:2}
+.carte .num{font-family:var(--serif);font-weight:500;letter-spacing:.18em;font-size:26px;color:#fff;text-shadow:0 1px 14px rgba(20,0,5,.6);line-height:1}
+.carte h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4vw,40px);text-transform:uppercase;line-height:1;margin:6px 0 10px}
+.carte p{font-size:13px;max-width:330px;opacity:.85}
+.carte .verre{position:absolute;top:18px;right:18px;z-index:2;background:rgba(255,251,247,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,251,247,.3);border-radius:40px;padding:8px 14px;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+
+/* ---------- manifeste ---------- */
+.manifeste{background:var(--bordeaux);color:var(--creme);padding:130px 0;text-align:center;position:relative;overflow:hidden;isolation:isolate}
+.manifeste .petales{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2}
+.manifeste::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 70% 62% at center,rgba(52,8,15,.9) 0%,rgba(59,10,18,.78) 55%,rgba(59,10,18,.42) 100%)}
+.manifeste .filigrane{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(90vw,620px);opacity:.06;pointer-events:none;z-index:-1}
+.manifeste blockquote{font-family:var(--serif);font-size:clamp(28px,5vw,54px);line-height:1.12;max-width:900px;margin:0 auto;position:relative}
+.manifeste blockquote .script{color:var(--rose);font-size:1.25em;line-height:.6}
+.manifeste .sur{color:var(--rose);display:block;margin-bottom:26px}
+.valeurs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:44px;position:relative}
+.valeurs span{border:1px solid rgba(212,165,165,.4);border-radius:40px;padding:7px 16px;font-size:12px;letter-spacing:.06em;color:var(--rose-pale)}
+
+/* ---------- réalisations ---------- */
+.realisations{background:var(--creme);padding:100px 0 110px}
+.galerie{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 22px 34px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.galerie::-webkit-scrollbar{display:none}
+.polaroid{flex:0 0 auto;width:min(68vw,280px);background:#fff;padding:10px 10px 46px;scroll-snap-align:center;box-shadow:0 22px 36px -24px rgba(59,10,18,.45);position:relative;transition:transform .5s var(--ease)}
+.polaroid:nth-child(odd){transform:rotate(-2.2deg)}.polaroid:nth-child(even){transform:rotate(1.8deg) translateY(14px)}
+.polaroid:hover{transform:rotate(0) translateY(-6px)}
+.polaroid img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.polaroid figcaption{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-family:var(--script);font-size:22px;color:var(--bordeaux)}
+.glisser{text-align:center;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gris)}
+
+/* ---------- déroulé ---------- */
+.deroule{background:var(--noir);color:var(--creme);padding:100px 0}
+.deroule .entete h2{color:var(--creme)}
+.deroule .entete .sur,.deroule .entete h2 .script{color:var(--rose)}
+.deroule .entete p{color:rgba(255,251,247,.6)}
+.etapes{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:860px){.etapes{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.etapes{grid-template-columns:1fr}}
+.etape{border-radius:18px;padding:28px 24px 30px;min-height:230px;display:flex;flex-direction:column}
+.etape:nth-child(1){background:#1a1a1a}.etape:nth-child(2){background:var(--rouge)}.etape:nth-child(3){background:var(--bordeaux)}.etape:nth-child(4){background:var(--creme);color:var(--bordeaux)}
+.etape .n{font-family:var(--serif);font-size:44px;line-height:1;opacity:.5}
+.etape h3{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:21px;margin:auto 0 10px;line-height:1.1;padding-top:40px}
+.etape p{font-size:13px;opacity:.8}
+
+/* ---------- avis ---------- */
+.avis{background:var(--papier);padding:100px 0;text-align:center}
+.avis .sur{color:var(--rouge)}
+.avis h2{font-size:clamp(34px,6vw,60px);color:var(--bordeaux);margin:18px 0 22px}
+.avis h2 .script{color:var(--rouge)}
+.avis p{max-width:480px;margin:0 auto 32px;color:var(--gris);font-size:15px}
+.etoiles{color:var(--rouge);letter-spacing:.3em;font-size:18px;margin-bottom:6px}
+.temoin{max-width:640px;margin:0 auto 40px;background:#fff;border-radius:18px;padding:34px 26px 28px;text-align:left;box-shadow:0 30px 50px -40px rgba(59,10,18,.55);position:relative}
+.temoin::before{content:"\201C";font-family:var(--serif);font-size:90px;color:var(--rose);position:absolute;top:-10px;left:18px;line-height:1}
+.avis .temoin p{font-family:var(--serif);font-size:19px;line-height:1.45;color:var(--noir);margin:14px 0 18px;max-width:none}
+.temoin .qui{font-family:var(--script);font-size:28px;color:var(--bordeaux);line-height:1}
+.temoin .quoi{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:4px}
+
+/* ---------- enveloppe ---------- */
+.reserver{background:linear-gradient(180deg,rgba(30,4,9,.86),rgba(59,10,18,.8)),url("petales-rose.jpg") center/cover var(--nuit);color:var(--creme);padding:100px 0 120px;text-align:center;overflow:hidden}
+.reserver .sur{color:var(--rose)}
+.reserver h2{font-size:clamp(36px,7vw,76px);margin:18px 0 0}
+.reserver h2 .script{color:var(--rose)}
+.enveloppe{position:relative;width:min(88vw,420px);aspect-ratio:1.5;margin:calc(min(88vw,420px) * .4) auto 0;cursor:pointer;perspective:900px}
+.enveloppe .fond{position:absolute;inset:0;background:var(--papier);border-radius:6px}
+.enveloppe .lettre{position:absolute;left:7%;right:7%;top:8%;height:84%;background:var(--creme);border-radius:4px;padding:22px 18px;color:var(--bordeaux);transition:transform .9s var(--ease) .25s;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.enveloppe .lettre .script{font-size:30px;line-height:1}
+.enveloppe .lettre small{font-size:11px;color:var(--gris);letter-spacing:.06em}
+.enveloppe .poche{position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:linear-gradient(to top right,#e9dccd 50%,transparent 50.4%) left/50.2% 100% no-repeat,linear-gradient(to top left,#efe3d6 50%,transparent 50.4%) right/50.2% 100% no-repeat;border-radius:0 0 6px 6px}
+.enveloppe .rabat{position:absolute;left:0;right:0;top:0;height:58%;z-index:3;transform-origin:top;transition:transform .7s var(--ease),z-index 0s .35s;
+  background:#e4d5c4;clip-path:polygon(0 0,100% 0,50% 100%);border-radius:6px 6px 0 0}
+.enveloppe .sceau{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);width:70px;height:70px;z-index:4;transition:opacity .4s}
+.enveloppe .sceau img{width:30px}
+.enveloppe .sceau::before{inset:8px}
+.enveloppe.ouverte .rabat{transform:rotateX(180deg);z-index:0}
+.enveloppe .lettre{z-index:1}
+.enveloppe.ouverte .sceau{opacity:0}
+.enveloppe.ouverte .lettre{transform:translateY(-62%)}
+.enveloppe .lettre>*{opacity:0;transition:opacity .4s}
+.enveloppe.ouverte .lettre>*{opacity:1;transition:opacity .5s .55s}
+.enveloppe-aide{margin-top:26px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+
+/* ---------- pied ---------- */
+footer{background:var(--noir);color:rgba(255,251,247,.7);padding:60px 0 34px;font-size:13px}
+footer .haut{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-end;border-bottom:1px solid rgba(255,251,247,.12);padding-bottom:34px}
+footer .marque{font-family:var(--serif);font-size:clamp(40px,9vw,86px);color:var(--creme);text-transform:uppercase;line-height:.9}
+footer .marque .script{color:var(--rose);font-size:.6em}
+footer ul{list-style:none;line-height:2.1}
+footer a:hover{color:var(--rose)}
+footer .bas{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:22px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,251,247,.45)}
+
+/* ---------- grain (papier, cuir) ---------- */
+.manifeste.grain,.reserver.grain{position:relative}
+.grain{isolation:isolate}
+.grain::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");opacity:.09;mix-blend-mode:overlay;pointer-events:none;z-index:1}
+.grain>.wrap,.grain>ol,.grain>.bas,.grain>.boite{position:relative;z-index:2}
+.grain>.fermer{z-index:3}
+
+/* ---------- apparitions ---------- */
+.rev{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rev.in{opacity:1;transform:none}
+.rev.d1{transition-delay:.12s}.rev.d2{transition-delay:.24s}.rev.d3{transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rev{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* ---------- chiffres ---------- */
+.chiffres{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,4vw,48px);max-width:560px;margin:6px auto 38px;padding:0}
+.chiffres li{display:flex;flex-direction:column;align-items:center;min-width:0}
+.chiffres b{font-family:var(--serif);font-weight:400;font-size:clamp(40px,8vw,58px);color:var(--bordeaux);line-height:1}
+.chiffres span{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin-top:8px;max-width:130px;text-align:center;line-height:1.5}
+/* ---------- faq ---------- */
+.faq{background:var(--papier);padding:100px 0;text-align:center}
+.faq .sur{color:var(--rouge)}
+.faq .liste{max-width:720px;margin:40px auto 0;text-align:left}
+.faq details{border-bottom:1px solid rgba(107,15,26,.18)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px 2px;font-family:var(--serif);font-size:clamp(18px,3.6vw,22px);color:var(--noir)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{font-style:normal;font-family:Montserrat,sans-serif;font-size:20px;color:var(--bordeaux);transition:transform .35s var(--ease);flex:0 0 auto}
+.faq details[open] summary i{transform:rotate(45deg)}
+.faq details p{margin:0 2px 22px;color:#4a4240;font-size:14.5px;line-height:1.7;max-width:none}
+/* ---------- formulaire ---------- */
+.demande{max-width:560px;margin:56px auto 0;background:var(--creme);color:var(--noir);border-radius:18px;padding:34px 24px 28px;text-align:left;box-shadow:0 40px 60px -40px rgba(0,0,0,.6);scroll-margin-top:90px}
+.demande h3{font-family:var(--serif);font-weight:400;font-size:30px;color:var(--bordeaux);margin:0 0 18px;text-align:center}
+.demande h3 .script{color:var(--rouge);font-size:1.2em}
+.demande label{display:block;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gris);margin-bottom:14px}
+.demande input,.demande select,.demande textarea{display:block;width:100%;margin-top:7px;font:15px/1.4 Montserrat,system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--noir);background:#fff;border:1px solid rgba(107,15,26,.2);border-radius:10px;padding:12px 14px;-webkit-appearance:none;appearance:none}
+.demande select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236B0F1A' stroke-width='1.5'/%3E%3C/svg%3E") right 14px center no-repeat}
+.demande input:focus,.demande select:focus,.demande textarea:focus{outline:none;border-color:var(--bordeaux);box-shadow:0 0 0 3px rgba(107,15,26,.12)}
+.demande .deux{display:grid;grid-template-columns:1fr;gap:0 14px}
+@media(min-width:560px){.demande .deux{grid-template-columns:1fr 1fr}.demande{padding:40px 36px 32px}}
+.demande .note{font-size:12px;color:var(--gris);margin:4px 0 16px;max-width:none}
+.demande button.pill{background:var(--bordeaux);color:var(--creme);border:0;cursor:pointer;width:100%;justify-content:center;font-family:inherit}
+.demande button.pill i{background:var(--creme);color:var(--bordeaux)}
+.demande .piege{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.merci{max-width:520px;margin:50px auto 0;background:var(--creme);color:var(--noir);border-radius:18px;padding:34px 26px}
+.merci .script{font-size:44px;color:var(--bordeaux)}
+.merci p{color:#4a4240;margin:10px auto 0}
+/* ---------- bouton fixe mobile ---------- */
+.barre-resa{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;justify-content:center;gap:12px;background:var(--bordeaux);color:var(--creme);border-radius:40px;padding:16px 20px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;box-shadow:0 18px 30px -14px rgba(0,0,0,.6);transform:translateY(140%);opacity:0;transition:transform .5s var(--ease),opacity .4s}
+.barre-resa i{font-style:normal;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--creme);color:var(--bordeaux)}
+.barre-resa.visible{transform:none;opacity:1}
+@media(min-width:860px){.barre-resa{display:none}}
+.etape .lien-etape{display:inline-block;margin-top:10px;color:inherit;font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.langue{font-size:10.5px;letter-spacing:.22em;font-weight:500;color:inherit;opacity:.8;padding:10px 6px;text-decoration:none}.langue:hover{opacity:1}
+
+/* ================= pages intérieures ================= */
+.hero.page{min-height:88svh}
+@media(min-width:860px){.hero.page .wrap{min-height:88svh}}
+.menu a[aria-current="page"]{color:var(--rose)}
+.voir-tout{text-align:center;margin-top:18px}
+.bloc{padding:100px 0}
+.bloc.papier{background:var(--papier)}
+.bloc.creme{background:var(--creme)}
+
+/* formules */
+.formules{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:900px){.formules{grid-template-columns:1fr}}
+.formule{background:var(--creme);border:1px solid rgba(107,15,26,.14);border-radius:22px;padding:30px 26px 28px;display:flex;flex-direction:column;position:relative}
+.formule.signature{background:var(--bordeaux);color:var(--creme);border-color:transparent;box-shadow:0 30px 50px -36px rgba(59,10,18,.8)}
+.formule .num{font-family:var(--serif);font-weight:500;letter-spacing:.18em;font-size:30px;color:var(--rouge);line-height:1}
+.formule.signature .num{color:var(--rose)}
+.formule .badge{position:absolute;top:26px;right:22px;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;border:1px solid currentColor;border-radius:30px;padding:6px 12px;color:var(--rouge)}
+.formule.signature .badge{color:var(--rose)}
+.formule h3{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:clamp(28px,3.4vw,36px);line-height:1;margin:16px 0 14px;color:var(--bordeaux)}
+.formule.signature h3{color:var(--creme)}
+.formule p{font-size:14px;color:var(--gris)}
+.formule.signature p{color:rgba(255,251,247,.8)}
+.formule ul{list-style:none;margin:18px 0 24px;padding:0;font-size:13.5px}
+.formule li{padding:10px 0;border-top:1px solid rgba(107,15,26,.12);display:flex;gap:12px;align-items:baseline}
+.formule.signature li{border-color:rgba(255,251,247,.16)}
+.formule li::before{content:"";flex:0 0 7px;height:7px;border-radius:50% 0 50% 50%;background:var(--rouge);transform:rotate(-45deg) translateY(-1px)}
+.formule.signature li::before{background:var(--rose)}
+.formule .prix{margin-top:auto;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--bordeaux)!important;font-weight:500}
+.formule.signature .prix{color:var(--rose)!important}
+
+/* toujours compris */
+.inclus{background:var(--bordeaux);color:var(--creme);padding:100px 0;position:relative}
+.inclus .entete h2{color:var(--creme)}
+.inclus .entete h2 .script,.inclus .entete .sur{color:var(--rose)}
+.inclus .entete p{color:rgba(255,251,247,.72)}
+.puces{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0 34px;padding:0}
+@media(max-width:860px){.puces{grid-template-columns:1fr}}
+.puces li{display:flex;gap:18px;align-items:baseline;padding:20px 0;border-top:1px solid rgba(212,165,165,.25);font-family:var(--serif);font-size:20px;line-height:1.25}
+.puces li small{font-family:var(--sans);font-size:11px;letter-spacing:.2em;color:var(--rose)}
+
+/* options */
+.options{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:860px){.options{grid-template-columns:1fr 1fr}}
+.option{background:#fff;border-radius:18px;padding:24px 20px;box-shadow:0 20px 40px -34px rgba(59,10,18,.5)}
+.option h3{font-family:var(--serif);font-weight:400;font-size:19px;color:var(--bordeaux);line-height:1.15;margin-bottom:8px;text-transform:uppercase}
+.option p{font-size:13px;color:var(--gris)}
+
+/* appel final */
+.appel{background:linear-gradient(180deg,rgba(30,4,9,.84),rgba(59,10,18,.82)),url("petales-rose.jpg") center/cover var(--nuit);color:var(--creme);text-align:center;padding:110px 0;position:relative}
+.appel .sur{color:var(--rose)}
+.appel h2{font-size:clamp(36px,7vw,72px);margin:18px 0 18px}
+.appel h2 .script{color:var(--rose)}
+.appel p{max-width:460px;margin:0 auto 30px;color:rgba(255,251,247,.82)}
+.grain>.wrap{position:relative;z-index:2}
+
+/* réalisations */
+.grille{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 12px}
+@media(min-width:860px){.grille{grid-template-columns:repeat(3,1fr);gap:22px;max-width:1180px;margin:0 auto;padding:0 22px}}
+.grille figure{margin:0;position:relative;border-radius:14px;overflow:hidden;cursor:zoom-in;background:var(--nuit);aspect-ratio:3/4}
+.grille figure:first-child{grid-column:span 2;aspect-ratio:auto}
+@media(min-width:860px){.grille figure:first-child{grid-column:span 2;grid-row:span 2}}
+.grille img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.grille figure:hover img{transform:scale(1.04)}
+.grille figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(to top,rgba(20,3,7,.78),transparent);color:var(--creme);font-family:var(--script);font-size:22px;line-height:1}
+.visionneuse{position:fixed;inset:0;z-index:80;background:rgba(10,2,4,.95);display:grid;place-items:center;padding:60px 16px;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.visionneuse.ouverte{opacity:1;visibility:visible}
+.visionneuse figure{margin:0;text-align:center}
+.visionneuse img{max-height:78svh;max-width:100%;border-radius:10px;margin:0 auto}
+.visionneuse p{color:var(--rose);font-family:var(--script);font-size:30px;margin-top:12px}
+.visionneuse button{position:absolute;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,251,247,.35);color:var(--creme);font-size:18px;background:rgba(10,2,4,.4)}
+.visionneuse .fermer-v{top:16px;right:16px}
+.visionneuse .prec,.visionneuse .suiv{top:50%;transform:translateY(-50%)}
+.visionneuse .prec{left:12px}.visionneuse .suiv{right:12px}
+
+/* notre histoire */
+.recit{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+@media(max-width:860px){.recit{grid-template-columns:1fr;gap:28px}}
+.recit .grand{font-family:var(--serif);font-size:clamp(28px,3.8vw,44px);line-height:1.15;color:var(--bordeaux)}
+.recit .grand .script{color:var(--rouge);font-size:1.2em}
+.recit p{color:#4a4240;font-size:15.5px;margin-bottom:18px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:700px){.duo{grid-template-columns:1fr}}
+.personne{background:var(--creme);border-radius:22px;padding:30px 26px;border:1px solid rgba(107,15,26,.14)}
+.personne .initiale{font-family:var(--script);font-size:70px;color:var(--rouge);line-height:.8;display:block}
+.personne h3{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:30px;color:var(--bordeaux);margin:14px 0 4px}
+.personne .role{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-bottom:14px;display:block}
+.personne p{font-size:14px;color:#4a4240}
+.sombre{background:var(--noir);color:var(--creme);padding:100px 0}
+.sombre .entete h2{color:var(--creme)}
+.sombre .entete .sur,.sombre .entete h2 .script{color:var(--rose)}
+.sombre .entete p{color:rgba(255,251,247,.6)}
+.frise{list-style:none;padding:0;max-width:760px;position:relative}
+.frise::before{content:"";position:absolute;left:6px;top:8px;bottom:30px;width:1px;background:rgba(212,165,165,.4)}
+.frise li{position:relative;padding:0 0 40px 42px}
+.frise li::before{content:"";position:absolute;left:0;top:7px;width:13px;height:13px;border-radius:50%;background:var(--rose);box-shadow:0 0 0 5px rgba(212,165,165,.18)}
+.frise time{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+.frise h3{font-family:var(--serif);font-weight:400;font-size:clamp(22px,3.2vw,30px);text-transform:uppercase;line-height:1.1;margin:6px 0 8px}
+.frise p{color:rgba(255,251,247,.72);font-size:14px}
+
+/* contact */
+.coord{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:900px;margin:0 auto}
+@media(max-width:760px){.coord{grid-template-columns:1fr}}
+.coord div{background:#fff;border-radius:18px;padding:24px;text-align:center}
+.coord small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-bottom:6px}
+.coord b{font-family:var(--serif);font-weight:400;font-size:20px;color:var(--bordeaux)}
+.reserver .demande{margin-top:40px}
+.demande .note a{color:var(--bordeaux);text-decoration:underline}
+
+/* mentions légales */
+.legal{padding:140px 0 90px;background:var(--creme)}
+.legal .wrap{max-width:760px}
+.legal h1{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:clamp(34px,6vw,56px);color:var(--bordeaux);line-height:1.02;margin:16px 0 30px}
+.legal h1 .script{color:var(--rouge)}
+.legal h2{font-family:var(--serif);font-weight:400;font-size:22px;color:var(--bordeaux);margin:36px 0 10px;text-transform:uppercase;scroll-margin-top:90px}
+.legal p,.legal li{color:#4a4240;font-size:14.5px}
+.legal a{color:var(--bordeaux);text-decoration:underline}
+.legal ul{padding-left:20px;margin:10px 0}
+.legal li{margin-bottom:6px}
+.legal .a-completer{background:#fbe7c6;padding:1px 6px;border-radius:4px}
+
+.credit{text-align:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin-top:22px}
+.photo-recit{margin:34px 0 0;border-radius:18px;overflow:hidden;position:relative;max-width:440px}
+.photo-recit img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.photo-recit figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(to top,rgba(10,2,4,.8),transparent);color:var(--creme);font-family:var(--script);font-size:24px;line-height:1.1}
+
+/* photo d'accueil claire (photos blanches) */
+.hero.clair{background:var(--papier)}
+.hero.clair::before{background:linear-gradient(180deg,rgba(8,1,3,.9) 0%,rgba(12,2,5,.72) 20%,rgba(20,3,7,.25) 36%,rgba(20,3,7,0) 46%,rgba(244,234,223,0) 52%,rgba(244,234,223,.72) 63%,rgba(244,234,223,.95) 73%,var(--papier) 100%)}
+.hero.clair p.chapo{color:#3d3331;text-shadow:none}
+.hero.clair .actions .pill.clair{background:var(--bordeaux);color:var(--creme)}
+.hero.clair .actions .pill.clair i{background:var(--creme);color:var(--bordeaux)}
+.hero.clair .actions .pill.ligne{color:var(--bordeaux)!important}
+@media(min-width:860px){
+  .hero.clair{background:var(--papier)}
+  .hero.clair::before{background:linear-gradient(90deg,var(--papier) 0%,rgba(244,234,223,.85) 30%,rgba(244,234,223,0) 52%)}
+  .hero.clair .sur{color:var(--rouge)}
+  .hero.clair h1{color:var(--bordeaux);text-shadow:none}
+  .hero.clair h1 .script{color:var(--rouge);text-shadow:none}
+  body.hero-clair header:not(.fixe){color:var(--bordeaux)}
+  body.hero-clair header:not(.fixe) .logo-c{display:none}
+  body.hero-clair header:not(.fixe) .logo-b{display:block}
+}
+/* lien visible sur les cartes de l'accueil */
+.carte .lien{display:inline-flex;align-items:center;gap:12px;margin-top:18px;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--creme);background:rgba(255,251,247,.14);border:1px solid rgba(255,251,247,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:40px;padding:9px 10px 9px 18px}
+.carte .lien i{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--creme);color:var(--bordeaux);display:grid;place-items:center;font-size:12px;transition:transform .4s var(--ease)}
+.carte:hover .lien i{transform:translateX(4px)}
+
+/* photo d'accueil très claire (plage) : titre bordeaux aussi sur téléphone */
+.hero.blanc::before{background:linear-gradient(180deg,rgba(244,234,223,.94) 0%,rgba(244,234,223,.7) 20%,rgba(244,234,223,0) 40%,rgba(244,234,223,0) 50%,rgba(244,234,223,.72) 62%,rgba(244,234,223,.95) 72%,var(--papier) 100%)}
+.hero.blanc .sur{color:var(--rouge)}
+.hero.blanc h1{color:var(--bordeaux);text-shadow:none}
+.hero.blanc h1 .script{color:var(--rouge);text-shadow:none}
+body.hero-blanc header:not(.fixe){color:var(--bordeaux)}
+body.hero-blanc header:not(.fixe) .logo-c{display:none}
+body.hero-blanc header:not(.fixe) .logo-b{display:block}
+@media(min-width:860px){.hero.blanc::before{background:linear-gradient(90deg,var(--papier) 0%,rgba(244,234,223,.85) 30%,rgba(244,234,223,0) 52%)}}
+
+/* menu en tiroir sur le côté */
+.menu{left:auto;right:0;width:min(86vw,370px);clip-path:none!important;transform:translateX(105%);transition:transform .55s var(--ease);justify-content:flex-start;padding:96px 30px 30px;box-shadow:-30px 0 60px -24px rgba(0,0,0,.55);overflow-y:auto}
+.menu.ouvert{transform:none}
+.menu ol{margin:0}
+.menu li{overflow:visible}
+.menu a{transform:none!important;font-size:clamp(22px,6vw,28px);padding:15px 0;gap:14px;transition:color .3s,padding .3s}
+.menu a:hover{padding-left:6px}
+.menu .fermer{top:20px;right:20px}
+.menu .resa-menu{margin-top:28px;align-self:flex-start;font-family:var(--sans);font-size:10.5px;padding:12px 12px 12px 22px;text-transform:uppercase;line-height:1}
+.menu .bas{margin:auto 0 0;padding-top:30px}
+.voile{position:fixed;inset:0;z-index:59;background:rgba(10,2,4,.45);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:opacity .45s,visibility .45s}
+.voile.visible{opacity:1;visibility:visible}
+
+/* continuer la visite */
+.suite{background:var(--creme);padding:34px 0;border-top:1px solid rgba(107,15,26,.1)}
+.suite .wrap{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.suite a{display:flex;flex-direction:column;gap:8px;background:var(--papier);border-radius:18px;padding:22px 20px;transition:background .3s,transform .4s var(--ease)}
+.suite a:hover{background:var(--rose-pale);transform:translateY(-2px)}
+.suite .suiv{text-align:right;background:var(--bordeaux);color:var(--creme)}
+.suite .suiv:hover{background:var(--rouge)}
+.suite small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+.suite .suiv small{color:var(--rose)}
+.suite b{font-family:var(--serif);font-weight:400;font-size:clamp(19px,3.4vw,28px);text-transform:uppercase;line-height:1.05;color:var(--bordeaux)}
+.suite .suiv b{color:var(--creme)}
+
+/* interrupteur discret Demandes · Wedding planning (téléphone et tablette) */
+.bascule{display:flex;align-items:center;gap:14px;margin-bottom:18px;color:var(--creme)}
+.hero.blanc .bascule{color:var(--bordeaux)}
+.bascule a{font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;padding:4px 0;opacity:.6;border-bottom:1px solid transparent;transition:opacity .3s}
+.bascule a[aria-current]{opacity:1;border-bottom-color:currentColor}
+.bascule a+a::before{content:"";display:inline-block;width:1px;height:10px;background:currentColor;opacity:.5;margin-right:14px;vertical-align:-1px}
+@media(min-width:1000px){.bascule{display:none}}
+/* liens dans l'en-tête sur ordinateur */
+.nav .liens{display:none}
+@media(min-width:1000px){
+  .nav .liens{display:flex;gap:30px;margin-left:auto;margin-right:28px}
+  .nav .liens a{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;padding:6px 0;border-bottom:1px solid transparent;transition:border-color .3s,opacity .3s;opacity:.85}
+  .nav .liens a:hover,.nav .liens a[aria-current]{border-color:currentColor;opacity:1}
+}
+
+/* photo d'accueil teintée : la photo reste nette et se fond dans une couleur tirée de la photo */
+.hero.teinte{background:var(--fond)}
+@media(max-width:859px){
+  .hero.teinte{display:flex;flex-direction:column;min-height:0;padding:0}
+  .hero.teinte::before{display:none}
+  .hero.teinte .wrap{display:contents}
+  .hero.teinte .haut{order:1;padding:112px 22px 0;position:relative}
+  .hero.teinte h1{font-size:clamp(32px,8.6vw,42px);margin-top:12px}
+  .hero.teinte .fond{order:2;position:relative;inset:auto;width:100%;height:56svh;max-height:520px;margin:-10px 0 -24px;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 16%,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 16%,#000 80%,transparent 100%)}
+  .hero.teinte .bas{order:3;padding:0 22px 64px;position:relative}
+  .hero.teinte .actions{margin-top:28px}
+}
+@media(min-width:860px){
+  .hero.teinte,.hero.teinte.clair{background:var(--fond)}
+  .hero.teinte::before,.hero.teinte.blanc::before{background:linear-gradient(90deg,var(--fond) 0%,var(--fond) 30%,rgba(0,0,0,0) 52%)}
+}
+
+/* titre de la page d'accueil un peu plus petit */
+.hero:not(.page) h1{font-size:clamp(34px,9.2vw,48px)}
+@media(min-width:860px){.hero:not(.page) h1{font-size:clamp(44px,4.6vw,68px)}}
+
+/* plein écran sur iPhone : le site passe sous l'heure et la batterie */
+header{padding-top:calc(18px + env(safe-area-inset-top))}
+header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
+.menu{padding-top:calc(96px + env(safe-area-inset-top))}
+.menu .fermer{top:calc(20px + env(safe-area-inset-top))}
+@media(max-width:859px){.hero .wrap{padding-top:calc(108px + env(safe-area-inset-top))}}
+@media(max-width:859px){.hero.teinte .haut{padding-top:calc(112px + env(safe-area-inset-top))}}
+.legal{padding-top:calc(140px + env(safe-area-inset-top))}
+
+@media(min-width:901px){.formules:has(> :nth-child(2):last-child){grid-template-columns:1fr 1fr;max-width:880px}}
+
+/* avis : plusieurs témoignages qui défilent */
+.temoins{display:flex;justify-content:center;gap:16px;margin:0 auto 40px}
+.temoins .temoin{margin:0}
+.temoins.plusieurs{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 22px 24px;margin:0 -22px 16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.temoins.plusieurs::-webkit-scrollbar{display:none}
+.temoins.plusieurs .temoin{flex:0 0 min(84vw,520px);scroll-snap-align:center}
+.temoin .etoiles-avis{color:var(--rouge);letter-spacing:.2em;font-size:14px;margin-top:20px}
+@media(min-width:1000px){.temoins.plusieurs{max-width:1180px;margin-left:auto;margin-right:auto}}
+
+</style>
+<link rel="alternate" hreflang="fr" href="https://vc-event.fr/">
+<link rel="alternate" hreflang="en" href="https://vc-event.fr/en">
+</head>
+<body>
+
+<header id="entete">
+  <div class="wrap nav">
+    <a href="en" aria-label="VC Event, home"><img class="logo-c" src="logo-creme.png" alt="VC Event"><img class="logo-b" src="logo.png" alt=""></a>
+    <nav class="liens" aria-label="Pages"><a href="proposals">Marriage proposals</a><a href="wedding-planning">Wedding planning</a><a href="portfolio">Portfolio</a><a href="our-story">Our story</a></nav>
+    <div class="droite">
+      <a class="langue" href="./" hreflang="fr" lang="fr" aria-label="Version française" onclick="try{localStorage.setItem('vc_langue','fr')}catch(e){}">FR</a>
+      <a class="pill plein" href="#demande">Book <i>↗</i></a>
+      <button class="burger" id="ouvrirMenu" aria-label="Open the menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="menu grain" id="menu" aria-label="Menu">
+  <button class="fermer" id="fermerMenu" aria-label="Close the menu">✕</button>
+  <ol>
+    <li><a href="en" aria-current="page"><small>01</small>Home</a></li>
+    <li><a href="proposals"><small>02</small>Marriage proposals</a></li>
+    <li><a href="wedding-planning"><small>03</small>Wedding planning</a></li>
+    <li><a href="portfolio"><small>04</small>Portfolio</a></li>
+    <li><a href="our-story"><small>05</small>Our story</a></li>
+    <li><a href="contact-us"><small>06</small>Contact</a></li>
+  </ol>
+  <a class="pill clair resa-menu" href="#demande">Book my date <i>→</i></a>
+  <p class="bas">contact@vc-event.fr · Paris &amp; Île-de-France</p>
+</nav>
+<div class="voile" id="voile"></div>
+
+<main id="haut">
+
+
+<section class="hero">
+  <img class="fond" src="accueil-toit.jpg" alt="Red rose heart arch on a rooftop at night, candle aisle and Will You Marry Me neon sign">
+  <div class="wrap">
+    <div class="haut">
+    <p class="sur rev">Marriage proposals · Wedding planning · Paris &amp; Île-de-France</p>
+    <h1 class="titre rev d1">From engagement <span class="script">to</span> the big day</h1>
+    </div>
+    <div class="bas">
+    <p class="chapo rev d2">We design your marriage proposal and plan your wedding, with the same care from the first petal to the last dance.</p>
+    <div class="actions rev d3">
+      <a class="pill clair" href="#univers">Discover <i>→</i></a>
+      <a class="pill ligne" style="color:var(--creme)" href="#realisations">Our work <i>↗</i></a>
+    </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="univers" id="univers">
+  <div class="wrap">
+    <div class="entete">
+      <div class="rev">
+        <span class="sur">Our two worlds</span>
+        <h2 class="titre">What we <span class="script">create</span></h2>
+      </div>
+      <p class="rev d1">Two moments, one standard: all you have to do is live the moment. We take care of the rest.</p>
+    </div>
+    <div class="cartes">
+      <a class="carte rev" href="proposals">
+        <img src="salle-rouge.jpg" alt="Proposal at the cinema: red rose heart arch and neon sign">
+        <span class="verre">New packages soon</span>
+        <div class="texte">
+          <h3>Marriage proposals</h3>
+          <p>Draping, medium arch or grand arch: a setting we install, perfect, then take down ourselves.</p>
+          <span class="lien">Discover <i>→</i></span>
+        </div>
+      </a>
+      <a class="carte rev d1" href="wedding-planning">
+        <img src="mariage-allee-dos.jpg" alt="The couple from behind, hand in hand, on the grass" style="object-position:center 30%">
+        <span class="verre">On quote</span>
+        <div class="texte">
+          <h3>Wedding planning</h3>
+          <p>Full wedding planning or day-of coordination, from the getting-ready. First conversation free.</p>
+          <span class="lien">Discover <i>→</i></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="manifeste grain" id="manifeste">
+  <img class="petales" src="petales-satin.jpg" alt="" aria-hidden="true" loading="lazy">
+  <div class="wrap">
+    <span class="sur rev">What we believe</span>
+    <blockquote class="rev d1">The most beautiful moments should never be a question of <span class="script">budget</span>.</blockquote>
+    <div class="valeurs rev d2">
+      <span>Respect</span><span>Love</span><span>Kindness</span><span>Understanding</span><span>Solidarity</span><span>Perseverance</span><span>Honesty</span><span>Transparency</span>
+    </div>
+  </div>
+</section>
+
+<section class="realisations" id="realisations">
+  <div class="wrap">
+    <div class="entete">
+      <div class="rev">
+        <span class="sur">Portfolio</span>
+        <h2 class="titre">Every yes <span class="script">is</span> unique</h2>
+      </div>
+      <p class="rev d1">Our first settings, told in pictures. The portfolio grows with every yes.</p>
+    </div>
+  </div>
+  <div class="galerie" id="galerie">
+    <figure class="polaroid"><img src="sur-les-toits.jpg" alt="Red heart arch on a rooftop, aisle of candles and roses"><figcaption>on the rooftops</figcaption></figure>
+    <figure class="polaroid"><img src="coeur-blanc-paris.jpg" alt="White rose heart arch on a rooftop, Will You Marry Me neon sign"><figcaption>in white, facing Paris</figcaption></figure>
+    <figure class="polaroid"><img src="signature-rouge.jpg" alt="Red rose heart arch, candles and petals in a studio"><figcaption>the red signature</figcaption></figure>
+    <figure class="polaroid"><img src="plage.jpg" alt="White rose heart arch on a beach, candles and neon sign"><figcaption>at the beach</figcaption></figure>
+    <figure class="polaroid"><img src="lac-rose.jpg" alt="Marry Me light-up letters, pink roses and candles by the lake"><figcaption>by the lake, in pink</figcaption></figure>
+    <figure class="polaroid"><img src="face-au-lac.jpg" alt="Red rose heart arch by the lake, Marry Me light-up letters"><figcaption>by the lake</figcaption></figure>
+    <figure class="polaroid"><img src="rose-tendre.jpg" alt="Soft pink rose heart arch, neon sign and Marry Me letters"><figcaption>in soft pink</figcaption></figure>
+    <figure class="polaroid"><img src="quelques-secondes-avant.jpg" alt="A future fiancé holding a bouquet of red roses, in front of the heart arch"><figcaption>a few seconds before</figcaption></figure>
+    <figure class="polaroid"><img src="toute-premiere.jpg" alt="The very first proposal: red heart arch under a street lamp"><figcaption>the very first</figcaption></figure>
+  </div>
+  <p class="glisser">Swipe →</p>
+  <p class="voir-tout rev"><a class="pill plein" href="portfolio">All our work <i>↗</i></a></p>
+</section>
+
+<section class="avis">
+  <div class="wrap">
+    <div class="etoiles rev">★★★★★</div>
+    <span class="sur rev">Guestbook</span>
+    <h2 class="titre rev d1">They <span class="script">said</span> yes</h2>
+    <ul class="chiffres rev d1">
+      <li><b>12</b><span>moments shared with us</span></li>
+      <li><b>8</b><span>marriage proposals</span></li>
+      <li><b>4</b><span>weddings</span></li>
+    </ul>
+    <div class="temoins" id="temoins">
+    <blockquote class="temoin rev d2">
+      <p>Honestly, the decoration was magnificent! You managed to create an atmosphere that was romantic, warm and intimate all at once, exactly as we had imagined for this special moment. We recommend you with our eyes closed, without hesitation, 1000%.</p>
+      <div class="qui">Andrea &amp; Naomi</div>
+      <div class="quoi">Marriage proposal</div>
+    </blockquote>
+    </div>
+    <p class="glisser" id="glisserAvis" hidden>Swipe →</p>
+    <p class="rev d2">Did you share a moment with us? Your review helps other couples dare to have their big moment.</p>
+    <a class="pill plein rev d3" href="avis">Leave a review <i>↗</i></a>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <span class="sur rev">Frequently asked questions</span>
+    <h2 class="titre rev d1">Before you <span class="script">write</span></h2>
+    <div class="liste">
+      <details class="rev"><summary>How far in advance should I book?<i>+</i></summary><p>As early as possible, especially in spring and summer. A last-minute request is still possible depending on our availability, with an urgency fee.</p></details>
+      <details class="rev"><summary>Where do you travel?<i>+</i></summary><p>All over Paris and Île-de-France. Travel is included up to 30 km, then €0.50 per kilometre. Outside Île-de-France: on quote.</p></details>
+      <details class="rev"><summary>How do I book my date?<i>+</i></summary><p>Write to us with the form just below. We reply with ideas and a quote. Your date is secured as soon as we receive the deposit, which is non-refundable. The balance is paid no later than 3 days before.</p></details>
+      <details class="rev"><summary>What if it rains?<i>+</i></summary><p>For an outdoor proposal, we find a back-up plan together or postpone at no cost.</p></details>
+      <details class="rev"><summary>How much does it cost?<i>+</i></summary><p>Our new packages and their prices are coming very soon. In the meantime, every project gets a personalised quote, adapted to your budget.</p></details>
+      <details class="rev"><summary>Do you also plan weddings?<i>+</i></summary><p>Yes: full wedding planning, or day-of coordination (starting 2 to 3 months before, for the planning schedule and liaison with your suppliers, then on the day from the getting-ready). Always on quote.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="reserver grain" id="reserver">
+  <div class="wrap">
+    <span class="sur rev">Your moment starts here</span>
+    <h2 class="titre rev d1">Something <span class="script">in mind</span>?</h2>
+    <div class="enveloppe rev d2" id="enveloppe" role="button" tabindex="0" aria-label="Open the envelope to write to us">
+      <div class="fond"></div>
+      <div class="lettre">
+        <span class="script">Write to us</span>
+        <small>Tell us about your project in a few lines</small>
+        <a class="pill plein" href="#demande">Book your date <i>↓</i></a>
+      </div>
+      <div class="poche"></div>
+      <div class="rabat"></div>
+      <div class="sceau"><img src="logo-creme.png" alt=""></div>
+    </div>
+    <p class="enveloppe-aide" id="aideEnveloppe">Tap the seal</p>
+    <div class="merci" id="merci" hidden>
+      <span class="script">Thank you</span>
+      <p>Your request has been sent. We will reply within 48 to 72 hours. Speak soon, Victoria and Clémence.</p>
+    </div>
+    <form class="demande rev" id="demande" action="https://formsubmit.co/contact@vc-event.fr" method="POST">
+      <input type="hidden" name="_subject" value="Nouvelle demande (anglais) · VC Event">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="box">
+      <input type="hidden" name="_next" id="retour" value="">
+      <input type="text" name="_honey" class="piege" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <h3>Your <span class="script">request</span></h3>
+      <div class="deux">
+        <label>Full name<input name="Nom" required autocomplete="name"></label>
+        <label>Phone<input name="Téléphone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>Email<input name="Email" type="email" required autocomplete="email"></label>
+      <label>Your project
+        <select name="Projet" required>
+          <option value="" disabled selected>Choose</option>
+          <option>Marriage proposal</option>
+          <option>Wedding · full wedding planning</option>
+          <option>Wedding · day-of coordination</option>
+          <option>I don't know yet</option>
+        </select>
+      </label>
+      <div class="deux">
+        <label>Preferred date<input name="Date" placeholder="Even approximate"></label>
+        <label>Venue or city<input name="Lieu" placeholder="Paris, your home, to be found…"></label>
+      </div>
+      <label>Your budget<input name="Budget" placeholder="Even a rough figure"></label>
+      <label>Tell us what you'd love<textarea name="Message" rows="4" placeholder="What you&#x27;d love, what you like, your story…"></textarea></label>
+      <p class="note">Your information is used only to reply to your request.</p>
+      <button class="pill clair" type="submit">Send my request <i>→</i></button>
+      <p class="note">Reply within 48 to 72 hours.</p>
+    </form>
+  </div>
+</section>
+
+
+<nav class="suite" aria-label="Keep exploring">
+  <div class="wrap">
+    <a class="prec" href="contact-us"><small>← Previous page</small><b>Contact</b></a>
+    <a class="suiv" href="proposals"><small>Next page →</small><b>Marriage proposals</b></a>
+  </div>
+</nav>
+
+</main>
+
+<a class="barre-resa" id="barreResa" href="#demande">Book my date <i>→</i></a>
+
+<footer>
+  <div class="wrap">
+    <div class="haut">
+      <div class="marque">VC Event<br><span class="script">de vision et de grâce</span></div>
+      <ul>
+        <li><a href="mailto:contact@vc-event.fr">contact@vc-event.fr</a></li>
+        <li>Paris &amp; Île-de-France · travel outside Île-de-France on quote</li>
+        <li><a href="proposals">Marriage proposals</a> · <a href="wedding-planning">Wedding planning</a></li>
+        <li><a href="portfolio">Portfolio</a> · <a href="our-story">Our story</a> · <a href="contact-us">Contact</a></li>
+        <li><a href="avis">Leave a review</a> · <a href="legal-notice">Legal notice and privacy</a></li>
+      </ul>
+    </div>
+    <div class="bas"><span>© <span id="annee">2026</span> VC Event</span><span>Marriage proposals and wedding planning</span></div>
+  </div>
+</footer>
+
+<script>
+  // En-tête : il se pose sur fond crème au défilement (toujours sur les pages sans photo)
+  const entete = document.getElementById('entete');
+  const clair = document.body.classList.contains('clair');
+  const couleurHaut = document.getElementById('couleurHaut'), hautInitial = couleurHaut.content;
+  const majEntete = () => {
+    const f = clair || scrollY > 30;
+    entete.classList.toggle('fixe', f);
+    const c = f ? '#FFFBF7' : hautInitial;
+    if (couleurHaut.content !== c) { couleurHaut.content = c; document.documentElement.style.background = c; document.body.style.background = c; }
+  };
+  majEntete(); addEventListener('scroll', majEntete, { passive: true });
+
+  // Menu
+  const menu = document.getElementById('menu'), voile = document.getElementById('voile');
+  const ouvrirM = () => { menu.classList.add('ouvert'); voile.classList.add('visible'); };
+  const fermerM = () => { menu.classList.remove('ouvert'); voile.classList.remove('visible'); };
+  document.getElementById('ouvrirMenu').addEventListener('click', ouvrirM);
+  document.getElementById('fermerMenu').addEventListener('click', fermerM);
+  voile.addEventListener('click', fermerM);
+  addEventListener('keydown', e => { if (e.key === 'Escape') fermerM(); });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', fermerM));
+
+  // Apparitions au défilement
+  const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); } }), { threshold: .14 });
+  document.querySelectorAll('.rev').forEach(el => obs.observe(el));
+
+  // Bouton « Réserver ma date » (téléphone) : visible après la photo, caché près du formulaire
+  const barre = document.getElementById('barreResa');
+  if (barre) {
+    const heroEl = document.querySelector('.hero');
+    const zones = document.querySelectorAll('#reserver, .appel, .suite, footer');
+    let horsHero = !heroEl; const vus = new Set();
+    const maj = () => barre.classList.toggle('visible', horsHero && vus.size === 0);
+    if (heroEl) new IntersectionObserver(([e]) => { horsHero = !e.isIntersecting; maj(); }, { threshold: .25 }).observe(heroEl);
+    const oz = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? vus.add(e.target) : vus.delete(e.target)); maj(); }, { threshold: 0 });
+    zones.forEach(z => oz.observe(z));
+    maj();
+  }
+
+  // Formulaire : retour sur la même page avec un message de remerciement
+  const retour = document.getElementById('retour');
+  if (retour) {
+    retour.value = location.href.split('#')[0].split('?')[0] + '?merci#reserver';
+    if (new URLSearchParams(location.search).has('merci')) { document.getElementById('demande').hidden = true; document.getElementById('merci').hidden = false; }
+    // Envoi sans quitter la page : le message de remerciement s'affiche tout de suite
+    const fm = document.getElementById('demande');
+    if (fm) fm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const bt = fm.querySelector('button[type=submit]');
+      if (bt) { bt.disabled = true; bt.style.opacity = '.6'; }
+      fetch('https://formsubmit.co/ajax/contact@vc-event.fr', { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(fm) })
+        .then(r => r.json())
+        .then(d => {
+          if (d && (d.success === 'true' || d.success === true)) {
+            const m = document.getElementById('merci');
+            fm.hidden = true; m.hidden = false;
+            m.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          } else { throw new Error('echec'); }
+        })
+        .catch(() => { if (bt) { bt.disabled = false; bt.style.opacity = ''; } fm.submit(); });
+    });
+  }
+
+  // Enveloppe (accueil)
+  const env = document.getElementById('enveloppe');
+  if (env) {
+    const basculer = () => { env.classList.toggle('ouverte'); document.getElementById('aideEnveloppe').textContent = env.classList.contains('ouverte') ? 'Speak soon' : 'Tap the seal'; };
+    env.addEventListener('click', e => { if (!e.target.closest('a')) basculer(); });
+    env.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); basculer(); } });
+  }
+
+  // Visionneuse (réalisations)
+  const vis = document.getElementById('visionneuse');
+  if (vis) {
+    const figs = [...document.querySelectorAll('.grille figure')];
+    const img = vis.querySelector('img'), leg = vis.querySelector('p');
+    let i = 0;
+    const montrer = n => { i = (n + figs.length) % figs.length; const f = figs[i]; img.src = f.querySelector('img').src; img.alt = f.querySelector('img').alt; leg.textContent = f.querySelector('figcaption').textContent; };
+    const fermer = () => vis.classList.remove('ouverte');
+    figs.forEach((f, n) => { f.tabIndex = 0; f.addEventListener('click', () => { montrer(n); vis.classList.add('ouverte'); }); f.addEventListener('keydown', e => { if (e.key === 'Enter') { montrer(n); vis.classList.add('ouverte'); } }); });
+    vis.querySelector('.fermer-v').addEventListener('click', fermer);
+    vis.querySelector('.prec').addEventListener('click', e => { e.stopPropagation(); montrer(i - 1); });
+    vis.querySelector('.suiv').addEventListener('click', e => { e.stopPropagation(); montrer(i + 1); });
+    vis.addEventListener('click', e => { if (e.target === vis) fermer(); });
+    addEventListener('keydown', e => { if (!vis.classList.contains('ouverte')) return; if (e.key === 'Escape') fermer(); if (e.key === 'ArrowLeft') montrer(i - 1); if (e.key === 'ArrowRight') montrer(i + 1); });
+    let x0 = null; vis.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+    vis.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) montrer(i + (dx < 0 ? 1 : -1)); x0 = null; });
+  }
+
+  // Avis publiés dans le livre d'or : ils s'ajoutent tout seuls sur le site
+  const blocAvis = document.getElementById('temoins');
+  if (blocAvis) {
+    const URL_AVIS = 'https://script.google.com/macros/s/AKfycbw6yXOuTOE0TcaspwKpsY9jZyqySVHwINqRj_1F1xW3bnKZciq7LCwHOy93Obb9SMJH/exec';
+    const esc = t => String(t || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    fetch(URL_AVIS + '?action=public').then(r => r.json()).then(d => {
+      if (!d || !d.ok || !d.avis || !d.avis.length) return;
+      d.avis.slice().reverse().forEach(a => {
+        const nom = esc(a.prenom) + (a.nom ? ' ' + esc(String(a.nom).trim().charAt(0)) + '.' : '');
+        const quoi = (a.prestation === 'mariage' ? 'Mariage' : 'Demande en mariage') + (a.ville ? ' · ' + esc(a.ville) : '');
+        const n = Math.max(0, Math.min(5, parseInt(a.note, 10) || 5));
+        const b = document.createElement('blockquote');
+        b.className = 'temoin';
+        b.innerHTML = '<div class="etoiles-avis">' + '★'.repeat(n) + '</div><p>' + esc(a.avis) + '</p><div class="qui">' + nom + '</div><div class="quoi">' + quoi + '</div>';
+        blocAvis.appendChild(b);
+      });
+      blocAvis.classList.add('plusieurs');
+      document.getElementById('glisserAvis').hidden = false;
+    }).catch(() => {});
+  }
+
+  // Année
+  document.getElementById('annee').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
