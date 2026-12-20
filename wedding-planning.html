@@ -687,7 +687,7 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
         <li>Paris &amp; Île-de-France · travel outside Île-de-France on quote</li>
         <li><a href="proposals">Marriage proposals</a> · <a href="wedding-planning">Wedding planning</a></li>
         <li><a href="portfolio">Portfolio</a> · <a href="our-story">Our story</a> · <a href="contact-us">Contact</a></li>
-        <li><a href="avis">Leave a review</a> · <a href="legal-notice">Legal notice and privacy</a></li>
+        <li><a href="leave-a-review">Leave a review</a> · <a href="legal-notice">Legal notice and privacy</a></li>
       </ul>
     </div>
     <div class="bas"><span>© <span id="annee">2026</span> VC Event</span><span>Marriage proposals and wedding planning</span></div>
@@ -793,7 +793,7 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
       if (!d || !d.ok || !d.avis || !d.avis.length) return;
       d.avis.slice().reverse().forEach(a => {
         const nom = esc(a.prenom) + (a.nom ? ' ' + esc(String(a.nom).trim().charAt(0)) + '.' : '');
-        const quoi = (a.prestation === 'mariage' ? 'Mariage' : 'Demande en mariage') + (a.ville ? ' · ' + esc(a.ville) : '');
+        const quoi = (a.prestation === 'mariage' ? 'Wedding' : 'Marriage proposal') + (a.ville ? ' · ' + esc(a.ville) : '');
         const n = Math.max(0, Math.min(5, parseInt(a.note, 10) || 5));
         const b = document.createElement('blockquote');
         b.className = 'temoin';

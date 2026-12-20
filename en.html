@@ -641,14 +641,14 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
     </ul>
     <div class="temoins" id="temoins">
     <blockquote class="temoin rev d2">
-      <p>Honestly, the decoration was magnificent! You managed to create an atmosphere that was romantic, warm and intimate all at once, exactly as we had imagined for this special moment. We recommend you with our eyes closed, without hesitation, 1000%.</p>
+      <p>Franchement la décoration était magnifique ! Vous avez réussi à créer une ambiance à la fois romantique, chaleureuse et intimiste, exactement comme on l'imaginait pour ce moment spécial. On vous recommande les yeux fermés et sans hésiter, à 1000 %.</p>
       <div class="qui">Andrea &amp; Naomi</div>
       <div class="quoi">Marriage proposal</div>
     </blockquote>
     </div>
     <p class="glisser" id="glisserAvis" hidden>Swipe →</p>
-    <p class="rev d2">Did you share a moment with us? Your review helps other couples dare to have their big moment.</p>
-    <a class="pill plein rev d3" href="avis">Leave a review <i>↗</i></a>
+    <p class="rev d2">Reviews are shown in their original language, as our clients wrote them. Did you share a moment with us? Your review helps other couples dare to have their big moment.</p>
+    <a class="pill plein rev d3" href="leave-a-review">Leave a review <i>↗</i></a>
   </div>
 </section>
 
@@ -742,7 +742,7 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
         <li>Paris &amp; Île-de-France · travel outside Île-de-France on quote</li>
         <li><a href="proposals">Marriage proposals</a> · <a href="wedding-planning">Wedding planning</a></li>
         <li><a href="portfolio">Portfolio</a> · <a href="our-story">Our story</a> · <a href="contact-us">Contact</a></li>
-        <li><a href="avis">Leave a review</a> · <a href="legal-notice">Legal notice and privacy</a></li>
+        <li><a href="leave-a-review">Leave a review</a> · <a href="legal-notice">Legal notice and privacy</a></li>
       </ul>
     </div>
     <div class="bas"><span>© <span id="annee">2026</span> VC Event</span><span>Marriage proposals and wedding planning</span></div>
@@ -848,7 +848,7 @@ header.fixe{padding-top:calc(10px + env(safe-area-inset-top))}
       if (!d || !d.ok || !d.avis || !d.avis.length) return;
       d.avis.slice().reverse().forEach(a => {
         const nom = esc(a.prenom) + (a.nom ? ' ' + esc(String(a.nom).trim().charAt(0)) + '.' : '');
-        const quoi = (a.prestation === 'mariage' ? 'Mariage' : 'Demande en mariage') + (a.ville ? ' · ' + esc(a.ville) : '');
+        const quoi = (a.prestation === 'mariage' ? 'Wedding' : 'Marriage proposal') + (a.ville ? ' · ' + esc(a.ville) : '');
         const n = Math.max(0, Math.min(5, parseInt(a.note, 10) || 5));
         const b = document.createElement('blockquote');
         b.className = 'temoin';
